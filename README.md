@@ -19,11 +19,12 @@ Use PEDAL to activate engines, ROUTE to reorder the chain, engine pages to selec
 
 ## Compatibility and status
 - Internal build: 2.0.0.2080; public release version: 2.0.2080. Plugin UID: MwF4.
-- Author-reported Akai Force hardware test on 2026-12-16: all functions working. Exact firmware and test duration have not been reconfirmed.
-- ARM32 and ARM64 builds are supplied in the SDK package; B2080 MPC hardware tests are not yet documented.
+- Author-reported B2080 hardware test on Akai Force, firmware 3.11.0, confirmed on 2026-12-16: all functions working. Test duration not recorded.
+- Author-confirmed successful B2080 hardware test on MPC One (Gen2), reported on 2026-12-16. Exact firmware and test duration not supplied.
+- ARM32 and ARM64 builds are supplied in the SDK package.
 - Catalog installation requires MPC OS 3.10.1 or later and External Plugin Support enabled. This is the catalog minimum, not a claim that every OS/device combination has been tested.
 - Windows is not included in this MPC SDK asset.
-- Release asset upload and OpenMPC catalog approval are pending.
+- [Public SDK release v2.0.2080](https://github.com/Fmoop/CreaturesX8/releases/tag/v2.0.2080) is available; OpenMPC catalog approval is pending.
 
 ## Installation and safety
 After approval, install via a compatible OpenMPC Plugin Manager. For manual installation, extract the SDK plugin folder into VST2 Plugins at the root of your chosen drive. Back up projects and presets, close the host and replace the old folder rather than installing two copies with UID MwF4. Restart and rescan. Start at low monitoring level and use independent output limiting: internal peak protection does not guarantee a ceiling of 0 dBFS. Universal feedback decay has not been established.
@@ -34,4 +35,4 @@ Independent community software; not affiliated with or endorsed by Akai Professi
 Report problems via GitHub Issues with device, firmware, plugin version and reproduction steps.
 
 ## License
-Free to download and use; closed source. FMooP authorizes OpenMPC to host the converted installation packages. See [LICENSE](LICENSE).
+Free to download and use; closed source. FMooP authorizes OpenMPC to host the converted installation packages and confirms redistribution rights for all bundled assets. See [LICENSE](LICENSE).
