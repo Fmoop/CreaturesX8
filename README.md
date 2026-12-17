@@ -20,11 +20,11 @@ Use PEDAL to activate engines, ROUTE to reorder the chain, engine pages to selec
 ## Compatibility and status
 - Internal build: 2.0.0.2080; public release version: 2.0.2080. Plugin UID: MwF4.
 - Author-reported B2080 hardware test on Akai Force, firmware 3.11.0, confirmed on 2026-12-16: all functions working. Test duration not recorded.
-- Author-confirmed successful B2080 hardware test on MPC One (Gen2), reported on 2026-12-16. Exact firmware and test duration not supplied.
+- Author-confirmed successful B2080 hardware test on MPC One (Gen2), firmware 3.11.0, reported on 2026-12-16. Test duration not recorded.
 - ARM32 and ARM64 builds are supplied in the SDK package.
 - Catalog installation requires MPC OS 3.10.1 or later and External Plugin Support enabled. This is the catalog minimum, not a claim that every OS/device combination has been tested.
 - Windows is not included in this MPC SDK asset.
-- [Public SDK release v2.0.2080](https://github.com/Fmoop/CreaturesX8/releases/tag/v2.0.2080) is available; OpenMPC catalog approval is pending.
+- [Public SDK release v2.0.2080](https://github.com/Fmoop/CreaturesX8/releases/tag/v2.0.2080) is available; the corrected SDK package uses the public version 2.0.2080. The official Catalog build passed on 2026-12-17; maintainer approval is pending.
 
 ## Installation and safety
 After approval, install via a compatible OpenMPC Plugin Manager. For manual installation, extract the SDK plugin folder into VST2 Plugins at the root of your chosen drive. Back up projects and presets, close the host and replace the old folder rather than installing two copies with UID MwF4. Restart and rescan. Start at low monitoring level and use independent output limiting: internal peak protection does not guarantee a ceiling of 0 dBFS. Universal feedback decay has not been established.
