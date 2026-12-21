@@ -12,5 +12,19 @@
     "device": "MPC One (Gen2)",
     "firmware": "3.11.0",
     "date": "2026-12-16"
+  },
+  {
+    "id": "creaturesx8",
+    "version": "2.0.2081",
+    "device": "Akai Force",
+    "firmware": "3.11.0",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "creaturesx8",
+    "version": "2.0.2081",
+    "device": "MPC One (Gen2)",
+    "firmware": "3.11.0",
+    "date": "2026-12-21"
   }
 ]
