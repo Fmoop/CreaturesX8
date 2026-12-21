@@ -7,10 +7,10 @@ CreaturesX8 is a stereo multi-effects insert with eight independently switchable
 | Engine | Function |
 |---|---|
 | DYN | Dynamics and transient shaping |
-| PITCH | Pitch shifting and harmonies |
 | EQ | Tone shaping and equalization |
-| DIRT | Drive and distortion |
-| GRIT | Lo-fi, tape and granular textures |
+| PITCH | Pitch shifting and harmonies |
+| DIRT | Lo-fi, tape and granular textures |
+| GRIT | Drive and distortion |
 | MOD | Modulation |
 | TIME | Delay |
 | SPACE | Reverb |
@@ -23,11 +23,11 @@ Use PEDAL to activate engines, ROUTE to reorder the chain, engine pages to selec
 - Author-confirmed successful B2080 hardware test on MPC One (Gen2), firmware 3.11.0, reported on 2026-12-16. Test duration not recorded.
 - ARM32 and ARM64 builds are supplied in the SDK package.
 - Catalog installation requires MPC OS 3.10.1 or later and External Plugin Support enabled. This is the catalog minimum, not a claim that every OS/device combination has been tested.
-- Windows is not included in this MPC SDK asset.
-- [Public SDK release v2.0.2080](https://github.com/Fmoop/CreaturesX8/releases/tag/v2.0.2080) is available; the corrected SDK package uses the public version 2.0.2080. The official Catalog build passed on 2026-12-17; maintainer approval is pending.
+- Windows is not included in this MPC SDK asset. No separate Windows download is currently published for this release.
+- [Public SDK release v2.0.2080](https://github.com/Fmoop/CreaturesX8/releases/tag/v2.0.2080) is available; the corrected SDK package uses the public version 2.0.2080. The official Catalog build passed on 2026-12-17; [Catalog PR #1696](https://github.com/open-mpc/mpc-vst-plugins/pull/1696) has been merged.
 
 ## Installation and safety
-After approval, install via a compatible OpenMPC Plugin Manager. For manual installation, extract the SDK plugin folder into VST2 Plugins at the root of your chosen drive. Back up projects and presets, close the host and replace the old folder rather than installing two copies with UID MwF4. Restart and rescan. Start at low monitoring level and use independent output limiting: internal peak protection does not guarantee a ceiling of 0 dBFS. Universal feedback decay has not been established.
+Install via a compatible OpenMPC Plugin Manager if the release is available there. For manual installation, extract the SDK plugin folder into VST2 Plugins at the root of your chosen drive. Back up projects and presets, close the host and replace the old folder rather than installing two copies with UID MwF4. Restart and rescan. Start at low monitoring level and use independent output limiting: internal peak protection does not guarantee a ceiling of 0 dBFS. Universal feedback decay has not been established.
 
 Independent community software; not affiliated with or endorsed by Akai Professional or inMusic.
 
