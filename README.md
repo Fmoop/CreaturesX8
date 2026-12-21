@@ -36,3 +36,5 @@ Report problems via GitHub Issues with device, firmware, plugin version and repr
 
 ## License
 Free to download and use; closed source. FMooP authorizes OpenMPC to host the converted installation packages and confirms redistribution rights for all bundled assets. See [LICENSE](LICENSE).
+
+For bug reports, feature requests and troubleshooting, see [FMooP support guidelines](SUPPORT.md) and [GitHub Issues](https://github.com/Fmoop/CreaturesX8/issues).
